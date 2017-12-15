@@ -1,2 +1,2 @@
 Welcome to the dotfiles wiki!
-![desktop-screenshot](https://imgur.com/zu9Qp04)
+![desktop-screenshot](https://i.imgur.com/zu9Qp04.png)
