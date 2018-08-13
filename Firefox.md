@@ -9,7 +9,7 @@
 
 ### Firefox Color
 
-I've made a few themes based on the [Nord color scheme](https://github.com/arcticicestudio/nord).  Themes you can import that i use: 
+I've made a few themes based on the [Nord color scheme](https://github.com/arcticicestudio/nord).
 
 #### [Nord (red)](https://color.firefox.com/?theme=XQAAAALUAAAAAAAAAABBKYhm849SCiazH1KEGccwS-xNVAVXeGEiojU3WeY5332Ug6Nh9vtrXfuUW8Xe60pkH_aWvF1eMKgONk0AWqMWFx-PNjjrzaBUa_qJUP4wyH7oxRjjo2pPcVIQ-9Bl3KJd46-d1neZCDonGFm_YIY043xKzeyo-1lVWQFYEQFht4yvoHg3yRiGVuNOh762YjcuSWvpsMS0axd4OiX_fHYak__qxvgA)
 ![Firefox - Nord (red)](https://raw.githubusercontent.com/patrick-motard/dotfiles/master/.config/dotfiles/screenshots/nord-firefox-red.png)
