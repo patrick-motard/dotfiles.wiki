@@ -2,7 +2,7 @@
 
 ## Vim
 
-|-----|-----|
+| ----- |----- |
 | installed | `neovim`(default), `vim` |
 | alias | `vim`, `nvim` |
 
