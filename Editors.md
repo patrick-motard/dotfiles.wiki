@@ -4,17 +4,14 @@
 
 |-----|-----|
 | installed | `neovim`(default), `vim` |
-|-----|-----|
 | alias | `vim`, `nvim` |
-|-----|-----|
+
 
 ### Files
 
 |-----|-----|
 |`~/.config/nvim/init.vim` | loaded when nvim starts, effectively just reads `~/.vimrc` |
-|-----|-----|
 | `~/.vimrc` | includes configuration for (n)vim, including plugins, key remaps, etc |
-|-----|-----|
 
 ### Aliases
 
