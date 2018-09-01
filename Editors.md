@@ -15,15 +15,11 @@
 
 ### Aliases
 | | |
-+-----|-----+
+|-----|-----|
 | leader | `<Space>` |
-+-----|-----+
 | yank | `<leader> y` |
-+-----|-----+
 | yank line | `<leader> yy` |
-+-----|-----+
 | paste | `<leader> p` |
-+-----|-----+
 
 ### Plugins
 
