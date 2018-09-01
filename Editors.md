@@ -14,7 +14,7 @@
 | `~/.vimrc` | includes configuration for (n)vim, including plugins, key remaps, etc |
 
 ### Aliases
-
+| | |
 +-----|-----+
 | leader | `<Space>` |
 +-----|-----+
