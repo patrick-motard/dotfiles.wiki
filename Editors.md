@@ -1,6 +1,4 @@
-# Editors
-
-## Vim
+# Vim
 | | |
 | - | - | 
 | installed | `neovim`(default), `vim` |
