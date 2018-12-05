@@ -1,5 +1,3 @@
-# ZSH
-
 ## Terminal
 
 Dotfiles uses [termite](https://github.com/thestinger/termite) as it's terminal. I chose termite because it is one of the most keyboard driven terminals. It supports vim-like keybinds. It is also easy to configure via config files. See the termite projects readme for keybinds.
