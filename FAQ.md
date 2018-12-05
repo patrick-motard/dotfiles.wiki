@@ -35,7 +35,7 @@ update='bash ~/.local/bin/setup/update'
 
 **Where are dotfiles shell scripts located?**
 
-`~/.local/bin/setup/install**
+`~/.local/bin/setup/install`
 
 
 **How do I update golang and it's packages?**
