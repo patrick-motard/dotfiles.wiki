@@ -1,5 +1,3 @@
-# Q&A
-
 **Where should I set my $PATH?**
 
 `~/.profile**
