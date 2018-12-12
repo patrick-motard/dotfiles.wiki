@@ -43,6 +43,40 @@ exec = ~/.local/bin/tools/polybar_alsa_module --mutefg "BF616A" --mutebg "88C0D0
 tail = true
 ```
 
+### Dependencies
+Dependencies are automatically installed as part of the [install](https://github.com/patrick-motard/dotfiles/blob/master/.config/dotfiles/wiki/INSTALL.md) of Dotfiles. In case you want to install/update
+them yourself, here is a list:
 
-### How it works
+Golang packages:
 
+- [dot](https://github.com/patrick-motard/dot)
+- [volume-go](https://github.com/itchyny/volume-go)
+
+Here is how I install golang packages: [example](https://github.com/patrick-motard/dotfiles/blob/master/.local/bin/setup/install#L262)
+
+Arch Packages:
+- pulseaudio
+- alsa-utils
+
+### Configuration
+
+Really the only configuration you'll likely need to do is to edit a few fields in `~/.local/bin/tools/polybar_alsa_module`. There are instructions detailed in that script. It's got a lot documented, but most of it is for me. You just need to run the command it recommends, which outputs the names of your output devices (your headphones and speakers). Then take those names and overwrite the names in the script (if you are confused, it is detailed more in the script).
+
+Once you've done that, you can restart polybar (`$mod+Shift+r` -> reloads i3 -> reloads polybar)
+
+### Debugging
+
+To get the output of individual modules, run them directly in your terminal. 
+
+example:
+
+`sh ~/.local/bin/tools/polybar_alsa_module`
+
+If you need to debug interacting with the click/scroll events of the modules, it's better to run kill polybar and run it it via your terminal so you can view stdout/stderr as you interact with it's modules:
+
+```
+pkill polybar
+sh ~/.config/polybar/launch.sh
+```
+
+Polybar will reload whenever it's config file is modified, but not when modules are modified. You will have to run the above command whenever you modify the modules.
