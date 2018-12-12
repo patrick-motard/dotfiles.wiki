@@ -80,3 +80,31 @@ sh ~/.config/polybar/launch.sh
 ```
 
 Polybar will reload whenever it's config file is modified, but not when modules are modified. You will have to run the above command whenever you modify the modules.
+
+## Using your Keyboard
+
+The following is already configured via the install and should work out of the box.
+In case you need to set this up yourself for some reason, here are the relevant chunks of code.
+
+### Spotify
+
+play/pause/next/prev spotify songs using your keyboards media keys.
+
+```
+# ~/.config/i3/config
+## play/next/previous using ~/.local/bin/tools/sp (control spotify via dbus)
+bindsym XF86AudioPlay exec --no-startup-id sp play # play acts as a toggle
+bindsym XF86AudioNext exec --no-startup-id sp next
+bindsym XF86AudioPrev exec --no-startup-id sp prev
+bindsym XF86AudioStop exec --no-startup-id sp pause
+```
+
+### Volume Up/Down
+
+```
+# ~/.config/i3/config
+# uses golang github.com/itchyny/volume-go
+bindsym XF86AudioRaiseVolume exec --no-startup-id volume up 3 && sh -c "volnoti-show $(volume get)" #increase sound volume
+bindsym XF86AudioLowerVolume exec --no-startup-id volume down 3 && sh -c "volnoti-show $(volume get)" #decrease sound volume
+bindsym XF86AudioMute exec --no-startup-id sh -c "mute_toggle" # mute sound (uses tools/mute_toggle script)
+```
