@@ -58,6 +58,9 @@ Arch Packages:
 - pulseaudio
 - alsa-utils
 
+AUR Packages:
+- awesome-terminal-fonts (used for the icons in the scripts, the volume/headphone icons)
+
 ### Configuration
 
 Really the only configuration you'll likely need to do is to edit a few fields in `~/.local/bin/tools/polybar_alsa_module`. There are instructions detailed in that script. It's got a lot documented, but most of it is for me. You just need to run the command it recommends, which outputs the names of your output devices (your headphones and speakers). Then take those names and overwrite the names in the script (if you are confused, it is detailed more in the script).
