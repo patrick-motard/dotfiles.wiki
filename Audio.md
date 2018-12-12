@@ -1,4 +1,4 @@
-## Polybar audio module
+## Using the Polybar audio modules
 
 From polybar, you can control your audio. 
 
