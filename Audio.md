@@ -63,7 +63,7 @@ AUR Packages:
 
 ### Configuration
 
-Really the only configuration you'll likely need to do is to edit a few fields in `~/.local/bin/tools/polybar_alsa_module`. There are instructions detailed in that script. It's got a lot documented, but most of it is for me. You just need to run the command it recommends, which outputs the names of your output devices (your headphones and speakers). Then take those names and overwrite the names in the script (if you are confused, it is detailed more in the script).
+Really the only configuration you'll likely need to do is to edit a few fields in `~/.local/bin/tools/polybar_alsa_module`. There are instructions detailed [in that script](https://github.com/patrick-motard/dotfiles/blob/master/.local/bin/tools/polybar_alsa_module). It's got a lot documented, but most of it is for me. You just need to run the command it recommends, which outputs the names of your output devices (your headphones and speakers). Then take those names and overwrite the names in the script (if you are confused, it is detailed more in the script).
 
 Once you've done that, you can restart polybar (`$mod+Shift+r` -> reloads i3 -> reloads polybar)
 
