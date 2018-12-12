@@ -1,6 +1,10 @@
 ## Using the Polybar audio modules
 
-From polybar, you can control your audio. 
+From polybar, you can control your audio.
+
+Here's what the modules look like on the polybar bar:
+
+![audio-modules](https://i.imgur.com/uiLSCn0.png) 
 
 ### Controls
 
