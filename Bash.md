@@ -1,6 +1,6 @@
 ## Colorized Output
 
-[!colorized-output](https://i.imgur.com/oj6nHwX.png)
+![colorized-output](https://i.imgur.com/oj6nHwX.png)
 
 You can output colorized lines in your bash scripts easily by using the [Colorize Tool](https://github.com/patrick-motard/dotfiles/blob/master/.local/bin/tools/colorize).
 
