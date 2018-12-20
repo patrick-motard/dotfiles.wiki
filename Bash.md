@@ -1,3 +1,39 @@
+## Quickly Creating New Scripts
+
+Create new bash scripts automatically using Dotfiles shortcuts!
+
+### Examples
+
+#### Create a new script called 'my-script' in current directory:
+```
+ns my-script
+```
+`$PWD/my-script` is created, executable, and open in vim.
+
+#### Create a new Tool (a bash script located in `$TOOLS` and in `$PATH`)
+```
+nt my-script
+```
+`$TOOLS/my-script` is created, executable, and open in vim.
+
+#### Create a new bash script in a specific directory
+
+```
+new_script -n my-script -p ~/Downloads/
+```
+`~/Downloads/my-script` is created, executable, and open in vim.
+
+## Editing Existing Tools
+
+Opening a script in your editor is easy enough. However, if you want to quickly edit a Tool (bash script in the $TOOLS directory) even if you aren't in the tools directory, use the same shortcut you used to create the script!
+
+```
+nt dot-update
+Error: dot-update already exists in /home/han/.local/bin/tools
+Edit dot-update? y/n
+```
+Press enter and your script will open in vim!
+
 ## Colorized Output
 
 ![colorized-output](https://i.imgur.com/oj6nHwX.png)
@@ -9,11 +45,14 @@ Your scripts need to know where colorized is located.
 In order to do this, I add the following to my `~/.zshrc`:
 
 ```
+## Location: ~/.zshrc
 export TOOLS="$HOME/.local/bin/tools"
 ```
 ### Usage
-In your bash script:
+
 ```
+## Location: your bash script
+
 # import Colorize
 source $TOOLS/colorize
 
@@ -23,9 +62,8 @@ color $Red "And this one will be red!"
 ```
 ### List Available Colors
 
-In your terminal:
-
 ```
+## Location: terminal
 colorize -h 
     # Reset
     Nocolor='\033[0m'       # Text Reset
@@ -63,3 +101,7 @@ colorize -h
     # Background
     On_Black='\033[40m'       # Black
 ```
+
+### Examples:
+
+- [dot-update](https://github.com/patrick-motard/dotfiles/blob/master/.local/bin/tools/dot-update)
