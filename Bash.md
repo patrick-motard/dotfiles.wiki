@@ -44,15 +44,14 @@ You can output colorized lines in your bash scripts easily by using the [Coloriz
 Your scripts need to know where colorized is located.
 In order to do this, I add the following to my `~/.zshrc`:
 
+Location: ~/.zshrc
 ```
-## Location: ~/.zshrc
 export TOOLS="$HOME/.local/bin/tools"
 ```
 ### Usage
 
+Location: your bash script
 ```
-## Location: your bash script
-
 # import Colorize
 source $TOOLS/colorize
 
@@ -60,10 +59,12 @@ source $TOOLS/colorize
 color $Green "This message will be green!"
 color $Red "And this one will be red!"
 ```
+
+
 ### List Available Colors
 
+In your terminal:
 ```
-## Location: terminal
 colorize -h 
     # Reset
     Nocolor='\033[0m'       # Text Reset
