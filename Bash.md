@@ -8,20 +8,20 @@ Create new bash scripts automatically using Dotfiles shortcuts!
 ```
 ns my-script
 ```
-`$PWD/my-script` is created, executable, and open in vim.
+`$PWD/my-script` is created, executable, and opened in vim.
 
 #### Create a new Tool (a bash script located in `$TOOLS` and in `$PATH`)
 ```
 nt my-script
 ```
-`$TOOLS/my-script` is created, executable, and open in vim.
+`$TOOLS/my-script` is created, executable, and opened in vim.
 
 #### Create a new bash script in a specific directory
 
 ```
 new_script -n my-script -p ~/Downloads/
 ```
-`~/Downloads/my-script` is created, executable, and open in vim.
+`~/Downloads/my-script` is created, executable, and opened in vim.
 
 ## Editing Existing Tools
 
