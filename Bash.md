@@ -4,7 +4,8 @@
 
 You can output colorized lines in your bash scripts easily by using the [Colorize Tool](https://github.com/patrick-motard/dotfiles/blob/master/.local/bin/tools/colorize).
 
-Make sure the $TOOLS env var is exported. I add the following to my `~/.zshrc`:
+Your scripts need to know where colorized is located.
+In order to do this, I add the following to my `~/.zshrc`:
 
 ```
 export TOOLS="$HOME/.local/bin/tools"
