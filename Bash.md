@@ -4,26 +4,26 @@ Create new bash scripts automatically using Dotfiles shortcuts!
 
 ### Examples
 
-#### Create a new script called 'my-script' in current directory:
+##### Create a new script called 'my-script' in current directory:
 ```
 ns my-script
 ```
 `$PWD/my-script` is created, executable, and opened in vim.
 
-#### Create a new Tool (a bash script located in `$TOOLS` and in `$PATH`)
+##### Create a new Tool (a bash script located in `$TOOLS` and in `$PATH`)
 ```
 nt my-script
 ```
 `$TOOLS/my-script` is created, executable, and opened in vim.
 
-#### Create a new bash script in a specific directory
+##### Create a new bash script in a specific directory
 
 ```
 new_script -n my-script -p ~/Downloads/
 ```
 `~/Downloads/my-script` is created, executable, and opened in vim.
 
-## Editing Existing Tools
+## Quickly Edit Existing Tools
 
 Opening a script in your editor is easy enough. However, if you want to quickly edit a Tool (bash script in the $TOOLS directory) even if you aren't in the tools directory, use the same shortcut you used to create the script!
 
