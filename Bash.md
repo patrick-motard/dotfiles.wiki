@@ -48,9 +48,11 @@ Location: ~/.zshrc
 ```
 export TOOLS="$HOME/.local/bin/tools"
 ```
+
+
 ### Usage
 
-Location: your bash script
+In your bash script:
 ```
 # import Colorize
 source $TOOLS/colorize
