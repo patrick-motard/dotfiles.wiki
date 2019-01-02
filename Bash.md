@@ -58,8 +58,15 @@ In your bash script:
 source $TOOLS/colorize
 
 # use Colorize
-color $Green "This message will be green!"
-color $Red "And this one will be red!"
+
+# entire line colored green
+color $Green "This message will be green!\n"
+
+# entire line colored red
+color $Red "And this one will be red!\n"
+
+# a few words in sentence colored red
+echo "hello this is the color " $(color $Red "red!") " This is awesome!"
 ```
 
 
