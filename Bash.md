@@ -38,13 +38,13 @@ Press enter and your script will open in vim!
 
 ![colorized-output](https://i.imgur.com/oj6nHwX.png)
 
-You can output colorized lines in your bash scripts easily by using the [Colorize Tool](https://github.com/patrick-motard/dotfiles/blob/master/.local/bin/tools/colorize).
+You can output colorized lines in your bash scripts easily by using the [dot-color Tool](https://github.com/patrick-motard/dotfiles/blob/master/.local/bin/tools/dot-color).
 
 ### Setup
 Your scripts need to know where colorized is located.
-In order to do this, I add the following to my `~/.zshrc`:
+In order to do this, I add the following to my `~/.profile`:
 
-Location: ~/.zshrc
+Location: `~/.profile`
 ```
 export TOOLS="$HOME/.local/bin/tools"
 ```
@@ -54,10 +54,10 @@ export TOOLS="$HOME/.local/bin/tools"
 
 In your bash script:
 ```
-# import Colorize
-source $TOOLS/colorize
+# import dot-color
+source $TOOLS/dot-color
 
-# use Colorize
+# use dot-color
 
 # entire line colored green
 color $Green "This message will be green!\n"
@@ -74,7 +74,7 @@ echo "hello this is the color " $(color $Red "red!") " This is awesome!"
 
 In your terminal:
 ```
-colorize -h 
+dot-color -h 
     # Reset
     Nocolor='\033[0m'       # Text Reset
 
