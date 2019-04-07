@@ -45,5 +45,11 @@ In terminal: `update_golang**
 
 **How do I update my pacman mirrorlist?**
 
-Relvant ['pacman: mirror list out of date #92'](https://github.com/patrick-motard/dotfiles/issues/92)
-In terminal: `update_pacman_mirrorlist`
+Relvant ['pacman: mirror list out of date #92'](https://github.com/patrick-motard/dotfiles/issues/92**
+In terminal: `update_pacman_mirrorlist**
+# General Ricing Info
+
+**How to edit cursor styles**
+
+[link](https://www.xaprb.com/blog/2006/04/24/beautiful-x11-cursors/)
+
