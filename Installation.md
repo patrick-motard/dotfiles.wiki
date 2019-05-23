@@ -47,6 +47,8 @@ You should see a Vundle buffer open, in which a list of plugins will show instal
 
 ## Desktop background image slideshow
 
+Note: This is now automatically set up by [dot-ansible](https://github.com/patrick-motard/dot-ansible). Documentation of how it's set up will stay here so you know how it works.
+
 This section will show you how to set up a desktop background image slideshow using `feh`, `fcron`.
 
 ### Technologies used:
