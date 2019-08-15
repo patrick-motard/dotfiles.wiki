@@ -12,7 +12,7 @@
 | `~/.vimrc` | includes configuration for (n)vim, including plugins, key remaps, etc |
 
 ### Aliases
-| | |
+| | run from normal mode |
 |-----|-----|
 | leader | `<Space>` |
 | yank | `<leader> y` |
