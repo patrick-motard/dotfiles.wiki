@@ -8,11 +8,9 @@ example:
 
 `curl -L -o install goo.gl/FThZtR && chmod +x install && sh install`
 
-The shortened url is for your convenience when typing. It links to [this gist](https://gist.githubusercontent.com/patrick-motard/0314ce77e1002443fdac0cca5a409e5c/raw). This command will download a gist that will start the install script for this project. NOTE: You will be prompted a few times for your root password while the script is running. You can view the install script [here](https://github.com/patrick-motard/dotfiles/blob/master/.local/bin/setup/install).
+The shortened url is for your convenience when typing. It links to [this gist](https://gist.githubusercontent.com/patrick-motard/0314ce77e1002443fdac0cca5a409e5c/raw). This command will download the gist and execute it. It will output further instructions. 
 
-After the install script is done, the OS will reboot.
-
-If the script fails, sometimes rebooting helps. (just type `reboot` in the terminal and press enter.)
+The gist installs [Ansible](https://www.ansible.com/) and my [dot-ansible project](https://github.com/patrick-motard/dot-ansible). Dot-ansible is a bunch of Ansible playbooks that will configure your system from scratch with packages and settings allowing it to utilize your fork of my dotfiles repo. If you find issues with dot-ansible, please submit a ticket [here](https://github.com/patrick-motard/dot-ansible/issues).
 
 # First Login
 
