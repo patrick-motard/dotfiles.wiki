@@ -33,6 +33,8 @@ Once installed, restart Spacemacs after install `SPC q r`. Once Spacemacs opens,
 
 ## Install vundle plugins:
 
+This should be done automatically, via a setting in the vimrc, but in case it isn't, follow the instructions below. 
+
 For quickly editing files in the terminal I prefer vim. I have configured vim to use a few plugins. These plugins are installed via a plugin manager. There are several to choose from. I have chosen Vundle. To install the plugins listed in `~/.vimrc`, do the following:
 
 1. move to workspace 2, this is where i prefer my main terminals to go: `Alt 2`
