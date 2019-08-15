@@ -5,4 +5,4 @@ Welcome to the dotfiles wiki!
 See the pages on the right for navigation to specific topics.
 
 ## Installation
-Instructions for installation can be found [here]()
+Instructions for installation can be found [here](https://github.com/patrick-motard/dotfiles/wiki/Installation)
