@@ -5,13 +5,11 @@ All aliases are currently listed in `~/.zshrc`. This list is not comprehensive.
 | alias      | Description                                                                                                              |
 |------------|--------------------------------------------------------------------------------------------------------------------------|
 | alias      | lists all aliases in your terminal                                                                                       |
-| setup-edit | Run this command if you would like to edit the install(dotfiles installer). (i.e. you want to install new packages)      |
 | tools      | cd to ~/.local/bin/tools directory in terminal                                                                           |
 | sz         | source ~/.zshrc                                                                                                          |
 | ez         | edit ~/.zshrc                                                                                                            |
 | xrl        | reload changes to ~/.Xresources                                                                                          |
-| bgf        | If you're in virtualbox and your desktop background is jank, this fixes it temporarily. I'm working on a better solution |
-| kl         | kubectl                                                                                                                  |
+| bgf        | If you're in virtualbox and your desktop background is jank, this fixes it temporarily |
 
 ## Tool Commands
 Tools are scripts included as part of this repo that are used either in config files (like polybar & i3), or you can use directly.
@@ -19,15 +17,15 @@ Tools are located in `~/.local/bin/tools` & `~/.local/bin/setup`
 
 | Action            | Command       | Location      | Description                                                                                                      |
 |-------------------|---------------|---------------|------------------------------------------------------------------------------------------------------------------|
-| update pacman/aur | update        | setup/update  | updates pacman and aur packages (there is an indicator in polybar that shows you if there are updates available) |
-| install dotfiles  | setup-install | setup/install | installs everything included in this repository, see setup instructions for more context                         |
-| take screenshot   | screenshot    |               | Places screenshot with data+time in `~/Dropbox/Screenshots/{YEAR}`, pass `-h` flag for additional options.       |
+| runs dot-ansible, updating your system | update        | setup/update  | updates pacman and aur packages (there is an indicator in polybar that shows you if there are updates available) |
+| take screenshot   | screenshot    |               | Places screenshot with data+time in `~/Dropbox/Screenshots/{YEAR}`, pass `-h` flag for additional options. You can also press the printscreen button     |
 
 ## Rofi Commands
 
 | Action           | Command                 | Type           | Description                                                                |
 |------------------|-------------------------|----------------|----------------------------------------------------------------------------|
-| open rofi        | alt+d                   | key combo      | Opens rofi                                                                 |
+| open rofi        | alt+d                   | i3 key combo      | Opens rofi                                                                 |
+| open rofi lastpass | alt+p | i3 key combo | Launches rofi in lastpass mode, allowing you to copy account username and passwords to your clipboard quickly |
 | rofi switch view | alt+n/p (next/previous) | rofi key combo | Switches between views in rofi when rofi is open. Views: run, ssh, windows |
 
 
