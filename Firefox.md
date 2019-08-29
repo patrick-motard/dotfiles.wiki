@@ -21,4 +21,5 @@ I've made a few themes based on the [Nord color scheme](https://github.com/arcti
 #### "Sorry. We’re having trouble getting your pages back. We are having trouble restoring your last browsing session. Select Restore Session to try again."
 
 Firefox has this annoying behavior of not restoring tabs automatically if you pkill the firefox process, it crashes, or you reboot your system while the browser is still open. Setting the following in your `about:config` (type that in your address bar) will fix that. Allowing firefox to restore tabs (if you have it set to do so) automatically without prompting you, no matter how firefox is closed.
-In about:config set browser.sessionstore.max_resumed_crashes to -1
+
+In `about:config` set `browser.sessionstore.max_resumed_crashes` to `-1`
